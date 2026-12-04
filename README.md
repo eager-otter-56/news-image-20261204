@@ -43,3 +43,14 @@ python3 main.py            # writes $MAKEFUN_OUTPUT_DIR/entry.png
 
 `main.py` prints its own FIT-CHECK (story counts, numbering,
 continent coverage, text-fit) — 0 issues for this build.
+
+## Fonts
+
+This work embeds glyph bitmaps rendered from the Liberation Fonts
+(Liberation Serif Bold, Liberation Sans, Liberation Sans Bold),
+licensed under the SIL Open Font License, Version 1.1. Copyright
+(c) 2007–2012 Red Hat, Inc. and contributors. The full OFL text is
+available at https://scripts.sil.org/OFL — the fonts themselves
+are not distributed with this entry, only bitmaps baked at the
+exact pixel sizes the image uses. The entry's own code is MIT
+(see LICENSE).
