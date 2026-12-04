@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Font attribution: this work embeds glyph bitmaps rendered from the
-Liberation Fonts (Liberation Serif Bold, Liberation Sans, Liberation
-Sans Bold), licensed under the SIL Open Font License, Version 1.1.
-Copyright (c) 2007-2012 Red Hat, Inc. and contributors. The full OFL
-text is available at https://scripts.sil.org/OFL — the fonts
-themselves are not distributed with this entry, only bitmaps baked
-at the exact pixel sizes the image uses.
