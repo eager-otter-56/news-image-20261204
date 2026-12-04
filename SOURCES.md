@@ -1,123 +1,148 @@
-# Sources — v1 (Friday 4 December 2026, provisional)
+# Sources — news-image-20261204 v2 (Friday 4 December 2026)
 
-Provisional morning build (~09:30 JST = 00:30 UTC 4 Dec): the UTC day
-has just begun, so this set is what the wires had verifiably reported
-by then. **Dating rule:** the competition counts events that happened
-or were first reported on 4 December 2026 in *any* time zone. Times
-below are the wires' own published times. Items published late on
-3 Dec GMT/ET fall on 4 Dec in time zones east of Greenwich (CET,
-MSK, IST, JST) or in UTC itself where after 19:00 EST — each entry
-notes where its 4 Dec date comes from. No time is invented: where
-the record has no verified time, the image prints a dash.
+Dating rule used throughout: an item qualifies only if the event
+happened, or it was first reported, on Friday 4 December 2026 in
+some time zone. The UTC basis is recorded for every main story.
+Counts on the image: 29 stories = 13 mains (3 heroes + 10 cards,
+numbered 1–13, map pins 1–13) + 16 ALSO briefs (stories 14–29).
+Continents across the 29: Europe, Asia, North America, South
+America, Africa, Oceania (all six).
 
-Status key (also printed on the image): CONFIRMED = several outlets
-or an official count · OFFICIAL = an authority's word · REPORTED =
-one outlet · CLAIM = one side's word only.
+## Heroes
 
-## Heroes (1–3)
+1. **Kyiv holds Day of Mourning** — CONFIRMED. Mayor Klitschko
+   declared Friday 4 Dec a Day of Mourning in Kyiv after the 2–3 Dec
+   strikes (13+ killed in the capital, incl. 4 at the Obolon/Oasis
+   mall); Zelenskyy appealed for more Patriot interceptors in his
+   evening address. Wires: Kyiv Independent, UNN, LB.ua (mourning
+   day itself: Fri 4 Dec, Kyiv).
+2. **Iran claims tankers hit mines in Hormuz** — CLAIM. IRGC navy
+   claimed a tanker hit a sea mine (Reuters, Thu 3 Dec, via Fars;
+   vessel unnamed, no independent confirmation; US officials called
+   such claims false). Al Jazeera's Fri 4 Dec liveblog headline
+   "Tehran claims more tankers hitting naval mines in Hormuz"
+   carries the claim series into Friday. Wires: Al Jazeera
+   (4 Dec liveblog), Reuters.
+3. **Kim Jong Un returns home** — OFFICIAL. Reuters (Seoul, Dec 4):
+   Kim returned home Friday, crossing the border at dawn aboard his
+   armoured train after leaving Tianjin Thursday; KCNA said the
+   visit advanced ties to a "new higher stage"; first state visit
+   by a North Korean leader in 44 years; seen off at Tianjin by
+   Wang Huning. Wires: KCNA, Reuters, Yonhap.
 
-1. **Nvidia chief grilled in Senate; Huang says AI chips were
-   smuggled into China.** REPORTED, 23:02 GMT 3 Dec (= 00:02 CET
-   4 Dec). BBC. Nvidia shares down 1.3% at $149.68 (Reuters, 14:30
-   EST 3 Dec). Huang denies breaking US law. (N Amer)
-2. **Russian strike hits Kyiv shopping mall (Oasis, Obolon);
-   4 killed, 26 injured.** REPORTED, 22:21 GMT 3 Dec (= 4 Dec
-   07:21 JST). BBC roundup; Kyiv police 11:50 Dec 3 (4 killed,
-   26 injured); BBC 08:42Z Dec 3 ("at least four killed").
-   The 25-killed / 90+-injured toll was Wednesday 2 Dec
-   NATIONWIDE (AP / Interior Ministry) — NOT the mall strike;
-   it is listed in DATE CHECK as OTHER DAY. (Europe)
-3. **Carney admits Canada will miss its 2030 climate target;
-   Net-Zero Action Agenda released; Bill C-39 passes House
-   169-153 the same day.** REPORTED, 22:01 GMT 3 Dec (= 4 Dec
-   07:01 JST). BBC (published 2026-12-03T22:01:10Z); AP.
-   Emissions on track ~25% below 2005 levels by 2030 vs the
-   40–45% pledge. (N Amer)
+## Cards 4–13
 
-## Cards (4–15)
+4. **US November jobs report** — TODAY. BLS release scheduled Fri
+   4 Dec 08:30 ET = 13:30 UTC; consensus ≈ +92k payrolls,
+   unemployment 4.1%. Wires: BLS schedule, Dow Jones/Newsquawk.
+5. **Italy general strike** — CONFIRMED. Grassroots unions (CUB,
+   SGB, USB, Orsa et al.) strike Fri 4 Dec; rail window 21:00 Thu →
+   21:00 Fri CET, aviation all Friday, schools/health affected.
+   Wires: US Embassy alert, Reuters.
+6. **Woolworths "Prices Dropped" ruling** — OFFICIAL. Federal
+   Court (Melbourne, Justice O'Bryan) judgment Fri 4 Dec AEDT: all
+   12 sample tickets misleading (266 products in the ACCC case,
+   2021–23); penalties at a later hearing. Wires: Reuters (Sydney,
+   Dec 4), ABC, ACCC.
+7. **Europe extreme-weather cost €112bn** — OFFICIAL. Mannheim/ECB
+   study in Nature Communications Earth & Environment, published
+   Thu 3 Dec 16:00 UTC = Fri 4 Dec JST/AEDT (first reported 4 Dec
+   in those zones; basis recorded here honestly): EU output €112bn
+   lower in 2026 (heat €58bn, drought €50bn, floods €4bn), €304bn
+   by 2030. Wires: Guardian, Straits Times, Nature.
+8. **England flu admissions record** — OFFICIAL. NHS England's
+   first weekly winter snapshot (published Thu 3 Dec; carried as
+   Friday's story by Guardian/NHS): average 3,834 flu patients/day
+   in the week to 29 Nov, 139 in critical care, highest ever for
+   the time of year. Wires: Guardian, NHS England.
+9. **Sydney heatwave 40–41°C** — OFFICIAL. Fri 4 Dec AEDT: Sydney
+   high 40°C, Extreme Heatwave Warning in force (Bureau of
+   Meteorology, via weather.com); western Sydney peak 40–41°C.
+   Wires: BoM, Guardian.
+10. **John Bolton sentencing** — TODAY. Fri 4 Dec 09:30 ET =
+    14:30 UTC, Greenbelt MD (Judge Chuang); pleaded guilty to one
+    Espionage Act count (retaining defence information);
+    prosecutors seek 5 years, defence probation; $2.25m fine
+    agreed. Wires: DOJ, Al Jazeera.
+11. **Bitcoin steadies after quantum-warning rout** — REPORTED.
+    Bitcoin crashed ~14% Thu 3 Dec to ~$51k (lowest since Aug
+    2024) after the NSA's 2 Dec post-quantum warning backed by 8
+    tech firms; on Fri 4 Dec it stabilised with a small rebound
+    (0x News daily brief 2026-12-04; NZ coverage: fell to ~US$51,000
+    early Friday NZ time, then recovered some). Wire: CNBC + market
+    wires. NOTE: this card replaces the brief's Darfur candidate —
+    the Nyala CARE guesthouse drone strike happened ~02:00 local
+    Thu 3 Dec (= 00:00 UTC 3 Dec, 4 Dec in NO time zone) and
+    Guterres condemned it on 3 Dec (UN News/Al Jazeera), so it
+    fails the strict dating rule despite appearing on the Dec-4
+    #1 page.
+12. **González returns from exile** — CONFIRMED. AP/Reuters
+    (Madrid, Dec 3): Edmundo González departed Madrid Thu 3 Dec,
+    arriving Caracas Thursday night local = Fri 4 Dec UTC, after
+    27 months in exile in Spain; arrest warrant still in place;
+    recognised as the 2024 election winner by the US, EU Parliament
+    and others. Wires: AP, Al Jazeera.
+13. **Chess: Sindarov leads Gukesh 5–3** — TODAY. FIDE World
+    Championship, Geneva (Fondation Martin Bodmer, Cologny):
+    Sindarov leads 5–3 after 8 games (Game 8 drawn Thu 3 Dec, 41
+    moves); Game 9 Fri 4 Dec 15:00 Geneva = 14:00 UTC, Sindarov
+    White; first to 7.5. Wires: FIDE, BNN.
 
-4. Bitcoin falls ~14% on 3 Dec; crypto market value below $2T.
-   CONFIRMED. Reuters (CoinMarketCap). (N Amer)
-5. Big Tech coalition issues late-night call for advanced
-   encryption as AI advances. REPORTED. Reuters; BBC.
-   (N Amer)
-6. Migrant boat aground off Mauritania; 100+ feared dead.
-   REPORTED. BBC. (Africa)
-7. El Nino strongest since records began, UN declares.
-   OFFICIAL. BBC. (Oceania)
-8. India's parliament approves landmark bills to expand
-   legislatures and redraw the electoral map. CONFIRMED.
-   Reuters; BBC. (S Asia)
-9. Vucic's party votes to boycott Serbia's presidential
-   election (vote 27 Dec). CONFIRMED. AP, 3 Dec.
-   Students' List nominee: Radomir Saicic, 65. (Europe)
-10. NASA's Europa Clipper buzzes Earth en route to Jupiter's
-    moon. CONFIRMED. AP, 3 Dec 15:51 ET (= 4 Dec JST). (N Amer)
-11. Murdoch nephew resigns after rape comments; Grace Tame
-    calls it 'vindication'. REPORTED, 23:15 GMT 3 Dec
-    (= 00:15 CET 4 Dec). BBC. (Oceania)
-12. Syrian naval chief killed during Saudi exercise; Houthis
-    claim attack. REPORTED, 19:10 GMT 3 Dec (= 4 Dec JST). BBC.
-    (Mid East)
-13. Boy drowns and thousands displaced in Gaza as heavy rain
-    floods the Strip. REPORTED. BBC. (Mid East)
-14. China seeks to regulate relationships between humans and
-    robots. REPORTED, 18:53 GMT 3 Dec (= 4 Dec JST). BBC.
-    (E Asia)
-15. Referees' body admits error: Gyokeres handball should have
-    had an on-field review (Man City v Arsenal, 2-2).
-    CONFIRMED. AP, 3 Dec. (Europe)
+## Numbers band (footnotes point at story numbers)
 
-## ALSO ticker (16–25)
+13+ → story 1 (dead in Kyiv) · 13:30 UTC → story 4 (jobs due) ·
+€112bn → story 7 · 3,834 → story 8 · 40–41°C → story 9 ·
+5–3 → story 13.
 
-16. US jobless claims drop to a 57-1/2-year low. OFFICIAL.
-    Reuters, 3 Dec. (N Amer)
-17. Audi, VW to hold board meetings on a $4bn US plant in
-    Georgia. REPORTED. Reuters, 3 Dec. (Europe)
-18. Chile judge frees French athletes held after posing at an
-    off-bounds geoglyph. CONFIRMED. AP, 3 Dec. (Lat Am)
-19. Argentina's bid to stop Falklands oil drilling rejected.
-    CONFIRMED. BBC, 3 Dec. (Lat Am)
-20. Norway ousts Nobel Peace Prize chair in a rare move.
-    REPORTED. BBC, 3 Dec. (Europe)
-21. Paraguay's ex-first lady charged with money laundering
-    after the Ueno bank collapse. REPORTED. BBC, 3 Dec. (Lat Am)
-22. EU force boards a suspected Russian 'shadow fleet' ship in
-    the Arabian Sea (BBC Verify shipping analysis). REPORTED.
-    BBC, 3 Dec. (Mid East)
-23. South Africa police investigate funeral parlour fraud after
-    122 bodies found in Cape Town. REPORTED. BBC, 3 Dec. (Africa)
-24. StarHub to sell remaining 38.92% Ensign stake to a Temasek
-    unit for S$330m ($255.75m). REPORTED. Reuters, Fri 4 Dec.
-    (E Asia)
-25. US Supreme Court divided over bans on assault-style rifles.
-    REPORTED. BBC, 3 Dec. (N Amer)
+## ALSO 14–29 (one-line briefs, sources as printed)
 
-## DATE CHECK — left out (in the research record, not on the page)
+Trump signs energy permitting law (AJ · ST) · Seoul shares open
+higher on chip gains — KOSPI +1.83% at the Fri 4 Dec open, Samsung
++1.87%, SK hynix +3.81% (YONHAP) · Korea fines 15 foreign airlines
+on fares (YONHAP) · Monash IVF hacked (ABC) · NZ to chair UAE
+CPTPP talks (RNZ) · Bangladesh urges India on Ganga talks (HINDU)
+· UNESCO backs Algeria zellige (AJ) · UNDP 2026 human-progress
+report (UNDP) · EU & France check ~670 Russian shadow ships
+(FR DIPL.) · Murdoch nephew resigns — BBC, 23:15 GMT 3 Dec = 4 Dec
+CET/JST (BBC) · Moscow warns US over journalist held by ICE (ST)
+· Bali New Asia Forum / Garuda eVTOL MOU (CAIXIN) · Japan v
+Colombia, FIFA U-17 World Cup last 16 (FIFA) · South Africa U-17s
+open COSAFA Youth Games defence (SAFA) · 'Kaitiakitanga' named
+most beautiful word (RNZ) · StarHub sells Ensign stake to Temasek
+unit — Reuters, explicitly "Fri 4 Dec" (REUTERS).
 
-The image prints 4 (Ethiopia, Kim's arrival, the 2 Dec toll,
-Senegal duplicate); Huawei and Musk stay in the record here.
+## Fix-up note (post-judging, 4 Dec)
 
-- Ethiopia backs plans for PM Abiy to become president — BBC,
-  2 Dec 23:41 GMT — OTHER DAY.
-- Kim Jong Un arrives in Beijing by armoured train for his
-  first state visit — 1 Dec 14:00 Beijing time; visit 1–3 Dec,
-  went home 3 Dec (Yonhap/Reuters) — OTHER DAY. Was hero 3 in
-  the first v1b render; removed by the fix-up after the
-  coordinator caught the date.
-- 25 killed / 90+ injured across Ukraine — Wednesday 2 Dec
-  nationwide toll (AP / Interior Ministry) — OTHER DAY. Was
-  wrongly attached to the Kyiv mall strike in the first v1b
-  render; the mall strike itself (Thu 3 Dec) killed 4.
-- Huawei found guilty of stealing US trade secrets — BBC,
-  24 Nov — OTHER DAY.
-- Musk's plan to send a million SpaceX data satellites into
-  space approved — BBC, 26 Nov — OTHER DAY.
-- Senegal boat: 'hundreds feared dead' — same incident as No. 6
-  — DUPLICATE (the BBC's confusion headline and its 100+ report
-  are one story).
+- **Mauritania migrant boat — checked for card 11, NOT swapped
+  in.** The story (100+ feared dead, boat ex-Bargny, Senegal,
+  capsized/ran aground off Nouadhibou) was first reported
+  **1–2 December 2026**: Reuters reports dated Tue 1 Dec
+  (Arab News update stamp 1 Dec 18:07; Al Jazeera 1 Dec), IOM
+  statement datelined Dakar/Geneva **2 Dec 2026**, UN News
+  2 Dec 2026. It is not a 4 Dec event in any time zone, so it
+  fails the dating rule and Bitcoin stays at card 11. Pin 11
+  (GLOBAL · MARKETS) was instead moved from the US-East pin
+  cluster to the central United States (Kansas, −98.0, 39.5),
+  still on North America and now separately readable. All 13
+  pins re-audited against their stories' locations: 1 Kyiv,
+  2 Hormuz, 3 Pyongyang, 4 Washington DC, 5 Rome, 6 Melbourne,
+  7 Brussels (EU study), 8 London, 9 Sydney, 10 Greenbelt MD
+  (stacked on 4 — same metro), 11 central US, 12 Caracas,
+  13 Geneva. No pin sits on a country its story is not about.
+- Card 5's printed source is shortened to "EMBASSY · REUTERS"
+  (the full "US EMBASSY · REUTERS" collided with the CONFIRMED
+  chip); the full wire credit stands in the card 5 entry above.
+- Card 10 headline corrected to "Ex-NS adviser John Bolton"
+  (Bolton was National Security Advisor, not NSA director);
+  body trimmed to two lines ("in a Maryland court" detail
+  stands in the card 10 entry above).
 
-## Region counts
+## DATE CHECK — considered and excluded (printed on the image)
 
-N Amer 7, Europe 5, Mid East 3, Lat Am 3, E Asia 2, Africa 2,
-Oceania 2, S Asia 1 = 25 stories, 8 regions.
+Jensen Huang Senate testimony (3 Dec) · India women's quota &
+parliament expansion vote (3 Dec) · Europa Clipper Earth flyby
+(3 Dec) · Turkey M5.4 Çorum quake (3 Dec) · Nepal 3,915 missing
+declared dead (3 Dec) · EU Meta scam-ads finding (3 Dec) · Carney
+drops Canada 2030 target (3 Dec) · Spain vote (29 Nov). The
+Carney item was this edition's v1 hero 3 before verification
+moved it here; Huang headlined the 20261203 edition.

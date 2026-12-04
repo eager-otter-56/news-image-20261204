@@ -1,7 +1,5 @@
 MIT License
 
-SPDX-License-Identifier: MIT
-
 Copyright (c) 2026 eager-otter-56
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -24,7 +22,10 @@ SOFTWARE.
 
 ---
 
-Font attribution: the glyphs embedded in main.py are rendered from the
-Liberation Fonts (Liberation Sans and Liberation Serif), licensed under
-the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
-Liberation is a trademark of Red Hat, Inc.
+Font attribution: this work embeds glyph bitmaps rendered from the
+Liberation Fonts (Liberation Serif Bold, Liberation Sans, Liberation
+Sans Bold), licensed under the SIL Open Font License, Version 1.1.
+Copyright (c) 2007-2012 Red Hat, Inc. and contributors. The full OFL
+text is available at https://scripts.sil.org/OFL — the fonts
+themselves are not distributed with this entry, only bitmaps baked
+at the exact pixel sizes the image uses.
